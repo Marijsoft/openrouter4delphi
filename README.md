@@ -14,3 +14,7 @@ per l'editor e per la Chat Window.
 * Una API key OpenRouter (`sk-or-v1-...`).
 
 * RAD Studio 13 contiene **due IDE** e il plugin va compilato e installato per entrambe per semplificare è stato creato gli eseguibile che automatizzano il processo
+
+## Licenza
+
+Questo progetto è distribuito sotto licenza MIT. Consulta il file [LICENSE](LICENSE).
