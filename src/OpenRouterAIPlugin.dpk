@@ -1,0 +1,50 @@
+package OpenRouterAIPlugin;
+
+{ Design time package: it is loaded by the RAD Studio IDE and registers the
+  OpenRouter AI plugin in the AI engine (see OpenRouterPlugin.Main). }
+
+{$R *.res}
+{$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
+{$ALIGN 8}
+{$ASSERTIONS ON}
+{$BOOLEVAL OFF}
+{$DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{$LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION OFF}
+{$OVERFLOWCHECKS ON}
+{$RANGECHECKS ON}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES ON}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $400000}
+{$DEFINE DEBUG}
+{$ENDIF IMPLICITBUILDING}
+{$IMPLICITBUILD ON}
+
+requires
+  rtl,
+  vcl,
+  vclactnband,
+  vclimg,
+  designide,
+  vclwinx,
+  xmlrtl,
+  RESTComponents,
+  bindcomp;
+
+contains
+  OpenRouterPlugin.Main in 'OpenRouterPlugin.Main.pas',
+  OpenRouterPlugin.Consts in 'OpenRouterPlugin.Consts.pas',
+  OpenRouterPlugin.Controller in 'OpenRouterPlugin.Controller.pas',
+  OpenRouterPlugin.Setting in 'OpenRouterPlugin.Setting.pas' {Frame_OpenRouterSetting: TFrame};
+
+end.
